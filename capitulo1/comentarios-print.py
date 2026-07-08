@@ -17,3 +17,4 @@ print("1,70")
 print("Nome: {} idade: {} altura: {}". format ("Luciana \n", "30 \n", "1,70") )
 
 print(1,2,3, sep= "-")
+
