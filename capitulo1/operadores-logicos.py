@@ -38,3 +38,4 @@ carro_vindo_direita = False
 carro_vindo_esquerda = False
 pode_atravessar = sinal_vermelho and not carro_vindo_direita and not carro_vindo_esquerda
 print("Posso atravessar a rua?", pode_atravessar)
+
