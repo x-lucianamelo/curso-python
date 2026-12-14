@@ -5,7 +5,8 @@
 saldo_em_texto = "4500.45"
 saldo = float (saldo_em_texto)
 total = saldo - 1000
-print ("Meu saldo bancário é: %.2f" % (total))      
+print ("Meu saldo bancário é: %.2f" % (total)) 
+
 
 
 
